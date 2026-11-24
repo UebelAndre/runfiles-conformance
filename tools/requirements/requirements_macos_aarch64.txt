@@ -109,8 +109,9 @@ pytokens==0.4.1 \
     --hash=sha256:d70e77c55ae8380c91c0c18dea05951482e263982911fc7410b1ffd1dadd3440
     # via black (~=0.4.0)
     # https://files.pythonhosted.org/packages/3d/92/790ebe03f07b57e53b10884c329b9a1a308648fc083a6d4a39a10a28c8fc/pytokens-0.4.1-cp311-cp311-macosx_11_0_arm64.whl#sha256=d70e77c55ae8380c91c0c18dea05951482e263982911fc7410b1ffd1dadd3440
-tomlkit==0.15.1 \
-    --hash=sha256:177a05aece5a8ca5266fd3c448abb47b8d352f09d477d3ca8332db4d89b24304
+tomlkit==0.15.3 \
+    --hash=sha256:a83ce6de3b648e68dd9b50aabadad749ba823eb58b1d026f3c0a283c4767a9c1 \
+    --hash=sha256:b3c3020ec1a4bd469d12e31fb4da938e7f6ba758cdbec3fd9047db63120eaf81
     # via pylint (>=0.10.1)
     # https://files.pythonhosted.org/packages/13/bc/8c13eb66537dce1d2bd3a57132902f38d0e7f5bb46fa9f4daed9fe9d76ee/tomlkit-0.15.1-py3-none-any.whl#sha256=177a05aece5a8ca5266fd3c448abb47b8d352f09d477d3ca8332db4d89b24304
 typing_extensions==4.16.0 \
